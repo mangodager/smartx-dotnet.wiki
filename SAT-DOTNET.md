@@ -1,0 +1,5 @@
+Sat (smartx smart map) is a public blockchain technology chain developed by smartx community team. It is a decentralized blockdag project supporting POW mining and "transaction DAG" structure. It can achieve unlimited performance expansion. It is essentially equivalent to the traditional blockchain system with parallel expansion, and can be infinitely parallel extended.
+
+Based on smatx platform, blockchain technology can be used in decentralized financial defi, decentralized exchange, decentralized social networking, private communication, game payment and other products. It connects global service providers and users through blockchain network, and builds a trusted and secure blockchain ecology based on decentralized financial defi and social entertainment.
+
+The future smartx platform is a multi platform of capital flow, information flow and value flow. In the trust value system constructed by smartx, all kinds of people or things transfer their self-worth through the blockchain network, forming a rich value Internet Network ecology, which will ultimately greatly improve the social production efficiency.
