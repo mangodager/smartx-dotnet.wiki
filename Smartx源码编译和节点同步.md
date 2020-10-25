@@ -10,7 +10,7 @@
 ![vs组件勾选](https://github.com/mysmartx/smartx/blob/main/vs组件勾选.jpg?raw=true)  
 # 第三步 安装ASP.NET Core 3.1  
  下载地址：https://dotnet.microsoft.com/download/dotnet-core/3.1  
-![安装asp.net core 3.1](https://github.com/mysmartx/smartx/blob/main/下载asp.net core 3.1.jpg?raw=true)  
+![安装asp.net3.1](https://github.com/mysmartx/smartx/blob/main/下载asp.net core 3.1.jpg?raw=true)  
 电脑是64位的选择x64下载，32位的选择x86下载,下载后双击安装直到完成  
 # 第四步 visual studio加载smartx源码并编译  
 启动visual studio2019 点击下图红色区域  
