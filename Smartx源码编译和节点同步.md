@@ -1,10 +1,10 @@
 # 第一步 在github上下载smartx源码并解压  
 官网下载地址：https://github.com/mangodager/smartx-dotnet.git  
-![smartx源码下载](https://github.com/mysmartx/smartx/blob/main/vs2019下载.jpg.jpg?raw=true)  
+![smartx源码下载](https://github.com/mysmartx/smartx/blob/main/1smartx源码下载.jpg?raw=true)  
 下载后完成解压。  
 # 第二步 安装visual studio 2019  
 官网下载地址：https://visualstudio.microsoft.com/zh-hans/downloads  
-![visual studio 2019下载](https://github.com/mysmartx/smartx/blob/main/vs2019下载.jpg.jpg?raw=true)  
+![visual studio 2019下载](https://github.com/mysmartx/smartx/blob/main/vs2019下载.jpg?raw=true)  
 下载完成后双击启动  
 1.在以下界面.NET桌面开发 2右侧默认勾选组件 3选择全部下载后在安装 4点击【安装】  
 ![vs组件勾选](https://github.com/mysmartx/smartx/blob/main/vs组件勾选.jpg?raw=true)  
@@ -27,7 +27,7 @@
 # 第六步 下载节点数据同步软件  
 下载smartx-dotnet alpha-1.2.zip
 下载地址1：https://github.com/mangodager/smartx-dotnet/releases/tag/1.2  
-![节点同步软件](https://github.com/mysmartx/smartx/blob/main/节点同步软件.jpg?raw=true)  
+![节点同步软件](https://github.com/mysmartx/smartx/blob/main/下载节点软件.jpg?raw=true)  
 下载地址2：https://wwa.lanzous.com/iVcHOhonuwb  
 下载地址3：https://pan.baidu.com/s/1IODbEOQfa3NGxly3bbEjtQ 提取码：8888  
 节点软件下载后解压，里面也有一个Bin文件夹，我们将第四步编译的Bin文件夹覆盖此处的Bin文件夹。
