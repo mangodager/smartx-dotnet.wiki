@@ -24,6 +24,8 @@
 # 第五步 下载必装组件  
 下载地址1：https://wwa.lanzous.com/iVR1rhooeuj  
 下载地址2：https://pan.baidu.com/s/1IODbEOQfa3NGxly3bbEjtQ 提取码：8888  
+完成第三步ASP.NET Core 3.1安装的只需要安装运行库合基，若没有执行第三步两个组件都需要安装。  
+![组件](https://github.com/mysmartx/smartx/blob/main/两个组件.jpg?raw=true)
 # 第六步 下载节点数据同步软件  
 下载smartx-dotnet alpha-1.2.zip
 下载地址1：https://github.com/mangodager/smartx-dotnet/releases/tag/1.2  
