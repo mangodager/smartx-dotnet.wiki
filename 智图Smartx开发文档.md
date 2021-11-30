@@ -98,3 +98,44 @@ https://wallet.smartx.one/satrpc/?v1.0.0&cmd=getnonce&address=fXDMHPEaxv6udVLBuB
 
 ![](http://106.75.144.161/txhash.png)
 
+例子:
+https://wallet.smartx.one/satrpc/?v1.0.0&cmd=Transfer&type=transfer&hash=1eae44a31242e0652abbe3f97700e5632fb3a2d35ab4f38bab9ae9fb6e2fdefa&nonce=46&addressIn=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd&addressOut=SmSzHLGiU1LebriTB6nTRFPRjh9assNxp&amount=33.5845&data=&depend=&timestamp=1618299280797&sign=1367ac6c3ea63cd31cc39f642ebb5df63062afb6ec192240431938f05c90769205b1f6e52f232088763faafa61e176681c8d8af953d353c1be6b76e3acd9d503725f0e5441d677c2d012c8d934da3d79350cec02448347e14cf300e1f15df9c7&remarks=
+
+rel:失败原因 ：
+-1、节点无出块权限
+-2、验签错误
+-3、余额小于0.002,无法扣除手续费
+-4、转出账户不存在
+-5、转出余额不足
+-6、小数点后位数超过8
+-7、节点拥堵
+-8、出入地址相同
+-9、交易已存在
+-10、转出地址无效
+-11、交易包大小超过限制
+
+### 1.1.12发送代币交易
+1.获取nonce值
+2.填写信息，发送交易
+{cmd=transfer,type=contract,hash=xxxxx,nonce=xx,addressIn=发送地址,addressOut=代币合约地址,amount=,data=,depend=,timestamp=世界时间,sign=xxxx}
+注意：代币交易与普通交易的区别
+1.addressOut是代币合约地址不是接收地址
+2.amount不需要填写,用空字符串
+3.data需要填写，格式为data(“接收地址”,”数量”)。注意字符串里面需要带双引号。
+4.type是contract
+例子：https://wallet.smartx.one/satrpc/?v1.0.0&cmd=transfer&type=contract&hash=d41b4cb4e78d923f9255652f653db865fd0e030d3b9cceb9f434f0f2ae768e34&nonce=47&addressIn=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd&addressOut=Qz9h3zz7dpwPgvMukpy8cTXPq7yNFoKmq&amount=&data=transfer("dzY6xwsjF8WKS9xQn7x5D8SLL53PDbeX4","2")&depend=&timestamp=1618300612894&sign=1501cc1b4d7524721dbed943b7d4467795fa2f996fc3a9975ae6c267afc98b76f6bb8f3c63e5279a2c4a36295a7fecbd1dcb6ced42e73feea59eba7a14fc0703725f0e5441d677c2d012c8d934da3d79350cec02448347e14cf300e1f15df9c7&remarks=
+
+### 1.1.13创建钱包
+1.得到js文件
+拿到源代码 ../wwwroot/js
+2.创建公私钥对及地址、私钥
+wallet.js 中函数
+//创建公私钥对
+Var Keypair = Wallet.CreateKeyPair(randomText);函数创建并返回公私钥对
+//获取地址
+Var address = Wallet.ToAddress(Keypair.publicKey);函数获取地址
+//获取私钥
+Var privateKey = Wallet.GetMnemonicWord(KeyPair);//获取私钥
+//私钥获取公私钥对
+Var Keypair =Wallet.ImportKeyPair(privateKey)
+
