@@ -95,4 +95,6 @@ https://wallet.smartx.one/satrpc/?v1.0.0&cmd=getnonce&address=fXDMHPEaxv6udVLBuB
 3.nonce值是交易成功后面才会增加，如果需要连续转账需要在本地记录nonce值	的变化，然后每次交易入链成功后进行添加。
 4.timestamp世界时间戳
 5.信息填写如下图。remarks为备注信息可填写。最后按照transferdata发送。
+
 ![](http://106.75.144.161/txhash.png)
+
