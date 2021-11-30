@@ -75,3 +75,24 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=getnearblock&browserIndex=59956
 注：如果想查询交易具体在那个区块，首先获取交易所在高度，然后获取高度+1的区块hash，然后利用此hash，查询出此主块所有的链接块的hash，然后再遍历所有链接区块的信息的交易，就能知道交易打包在哪个块。
 例子：
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=block-by-hash&hash=00000000d1c11eea5fbf587d51293350b238b76cb671afcd860b9182fb814c3c
+
+### 1.1.11发送普通SAT交易
+#### 1.1.11.1获取nonce值
+{ cmd=genonce,address=xxxx}
+成功返回nonce值
+失败或者无交易历史返回nonce值0
+例子：
+https://wallet.smartx.one/satrpc/?v1.0.0&cmd=getnonce&address=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd
+
+#### 1.1.11.2填写信息,发送交易
+{cmd=transfer,type=transfer,hash=xxxxx,nonce=xx,addressIn=发送地址,addressOut=接收地址,amount=交易金额,data=,depend=,timestamp=世界时间,sign=xxxx}
+发送交易成功返回success值true代表入链了
+发送交易失败返回success值false 代表交易未入链，rel值代表失败原因。
+
+注意：
+1.普通交易data和depend 空字符串即可
+2.nonce值获取之后要加一
+3.nonce值是交易成功后面才会增加，如果需要连续转账需要在本地记录nonce值	的变化，然后每次交易入链成功后进行添加。
+4.timestamp世界时间戳
+5.信息填写如下图。remarks为备注信息可填写。最后按照transferdata发送。
+
