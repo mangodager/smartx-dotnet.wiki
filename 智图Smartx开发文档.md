@@ -319,18 +319,26 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=Transfer&type=contract&hash=7fd2c8
 SmartXSDK.getAuth(saveInfo);
 
 这个函数自己定义一个写在页面里面
+
 SaveInfo(info){
+
           this.info = info;
+
           if(info.checkInfo==="getAuth"){
+
             this.address=info.address;保存数据使用
+
           }
+
           if(info.checkInfo==="sendTran"){
+
             this.hash=info.hash;//保存数据使用
+
             this.tranHash.push(info.hash);
+
           }
+
 }
-
-
 
 
 
