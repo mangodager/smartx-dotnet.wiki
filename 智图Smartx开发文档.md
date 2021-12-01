@@ -161,8 +161,8 @@ rel:失败原因 ：
 https://wallet.smartx.one/satrpc/?v1.0.0&cmd=transfer&type=contract&hash=d41b4cb4e78d923f9255652f653db865fd0e030d3b9cceb9f434f0f2ae768e34&nonce=47&addressIn=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd&addressOut=Qz9h3zz7dpwPgvMukpy8cTXPq7yNFoKmq&amount=&data=transfer("dzY6xwsjF8WKS9xQn7x5D8SLL53PDbeX4","2")&depend=&timestamp=1618300612894&sign=1501cc1b4d7524721dbed943b7d4467795fa2f996fc3a9975ae6c267afc98b76f6bb8f3c63e5279a2c4a36295a7fecbd1dcb6ced42e73feea59eba7a14fc0703725f0e5441d677c2d012c8d934da3d79350cec02448347e14cf300e1f15df9c7&remarks=
 
 ### 1.1.13创建钱包
-1.得到js文件
-拿到源代码 ../wwwroot/js
+1.得到源代码wallet.js
+https://github.com/mangodager/smartx-dotnet/blob/master/wwwroot/js/wallet.js
 
 2.创建公私钥对及地址、私钥
 
