@@ -193,7 +193,7 @@ Var Keypair =Wallet.ImportKeyPair(privateKey)
 
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=global-info
 
-###1.2.2获取矿池节点信息
+### 1.2.2获取矿池节点信息
 {cmd=rules}
 成功返回矿池节点信息
 失败返回空
