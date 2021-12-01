@@ -14,7 +14,9 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=transactions&address=fXDMHPEaxv6ud
 {cmd=contract,address=xxx,index=x}
 成功返回带有代币交易数据的数组。
 失败或者无交易返回空数组。
+
 例子：
+
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=contract&address=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd&index=0
 
 ### 1.1.3查询代币的简称
@@ -22,7 +24,9 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=contract&address=fXDMHPEaxv6udVLBu
 conAddress 是代币合约地址
 成功返回代币简称。
 失败或者无结果返回错误。
+
 例子：
+
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=callFun&consAddress=iSA5ABcCBfr5DTFYoxyNPnLSckoWz4KSk&data=symbol()
 
 ### 1.1.4查询代币的总量
@@ -30,7 +34,9 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=callFun&consAddress=iSA5ABcCBfr5DT
 conAddress 是代币合约地址
 成功返回代币总量。
 失败或者无结果返回错误。
+
 例子：
+
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=callFun&consAddress=iSA5ABcCBfr5DTFYoxyNPnLSckoWz4KSk&data=totalSupply()
 
 ### 1.1.5查询代币的全称
