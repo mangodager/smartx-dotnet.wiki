@@ -145,9 +145,13 @@ rel:失败原因 ：
 2.填写信息，发送交易
 {cmd=transfer,type=contract,hash=xxxxx,nonce=xx,addressIn=发送地址,addressOut=代币合约地址,amount=,data=,depend=,timestamp=世界时间,sign=xxxx}
 注意：代币交易与普通交易的区别
+
 1.addressOut是代币合约地址不是接收地址
+
 2.amount不需要填写,用空字符串
-3.data需要填写，格式为data(“接收地址”,”数量”)。注意字符串里面需要带双引号。
+
+3.data需要填写，格式为data(“接收地址”,”数量”)。注意字符串里面需要带双引号
+
 4.type是contract
 
 例子：
