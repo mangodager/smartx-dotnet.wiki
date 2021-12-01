@@ -314,7 +314,7 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=Transfer&type=contract&hash=7fd2c8
 下载SmartXSDK
 
 ### 1.4.1授权接口
-1.3.1.1获取授权与用户地址
+获取授权与用户地址
 
 SmartXSDK.getAuth(saveInfo);
 
@@ -332,7 +332,7 @@ SaveInfo(info){
 
           if(info.checkInfo==="sendTran"){
 
-            this.hash=info.hash;//保存数据使用
+            this.hash=info.hash;保存数据使用
 
             this.tranHash.push(info.hash);
 
@@ -341,5 +341,11 @@ SaveInfo(info){
 }
 
 
+### 1.4.2支付接口
 
+返回交易hash，根据hash判断交易是否成功
 
+SmartXSDK.sendPostMessageTran(receiver,amount,remarks);
+receiver:接收地址，
+amount:交易金额，
+remarks：备注信息。
