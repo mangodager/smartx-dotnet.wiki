@@ -291,4 +291,11 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=callfun&consAddress=gdnw9zpxekX2bR
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=transfer&type=contract&hash=84eb890273e6edda8e18be95129238622f1cd10a8a6e4c78b0e3dfda28d751cc&nonce=111&addressIn=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd&addressOut=VMHhAAYjvG4WiwTBkZpwD9qXJEMHavVAn&amount=&data=addLiquidity("100000","100000")&depend=&timestamp=1620703664343&sign=7b5bd02c23117152babc67ec2b0a408a0f74b12b97b21e1315f7156116138b83c44411eddc538c621915f311ddda21d4555d4fc2b98f4a594ffa1889ba333d0a725f0e5441d677c2d012c8d934da3d79350cec02448347e14cf300e1f15df9c7&remarks=
 
 
+### 1.3.7转移质押合约
+转移质押合约是发送一笔代币转账。
+{cmd=transfer,type=contract,hash=xxxxx,nonce=xx,addressIn=发送地址,addressOut=转出代币合约地址,amount=,data=diversionLiquidity("转移的凭证数量","转移至的合约地址"),depend=,timestamp=世界时间,sign=xxxx}
+
+例子：
+
+https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=Transfer&type=contract&hash=85e11278544ffb03848cd09c6d118385359a122261aaa31d2592900215d5381e&nonce=112&addressIn=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd&addressOut=VMHhAAYjvG4WiwTBkZpwD9qXJEMHavVAn&amount=&data=diversionLiquidity("1","oMA8jZMP59uo6YrwNsJCiiCsYdGhDBNCC")&depend=&timestamp=1620704539357&sign=140f6b6bf4f91a5093e4788e8f0b8bdc71b5368bbdb38b3dbccfd944a094621b5ce2ec0af4d0faafd5445d171e1e5e52021fbfa6dbc89f286477fcd17a2afa0d725f0e5441d677c2d012c8d934da3d79350cec02448347e14cf300e1f15df9c7&remarks=
 
