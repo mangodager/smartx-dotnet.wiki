@@ -184,7 +184,7 @@ Var privateKey = Wallet.GetMnemonicWord(KeyPair);获取私钥
 
 Var Keypair =Wallet.ImportKeyPair(privateKey)
 
-## 1.2其他接口
+##1.2其他接口
 ###1.2.1获取全网信息：
 {cmd=global-info}
 成功返回当前高度、全网难度、全网算力
