@@ -186,9 +186,7 @@ Var Keypair =Wallet.ImportKeyPair(privateKey)
 
 ## 1.2其他接口
 
-### 1.1.13获取全网信息
-
-###1.2.1 获取全网信息：
+### 1.2.1获取全网信息
 {cmd=global-info}
 成功返回当前高度、全网难度、全网算力
 例子：
