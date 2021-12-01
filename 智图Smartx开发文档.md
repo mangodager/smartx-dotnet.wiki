@@ -142,7 +142,9 @@ rel:失败原因 ：
 
 ### 1.1.12发送代币交易
 1.获取nonce值
+
 2.填写信息，发送交易
+
 {cmd=transfer,type=contract,hash=xxxxx,nonce=xx,addressIn=发送地址,addressOut=代币合约地址,amount=,data=,depend=,timestamp=世界时间,sign=xxxx}
 注意：代币交易与普通交易的区别
 
