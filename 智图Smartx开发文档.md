@@ -44,7 +44,10 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=callFun&consAddress=iSA5ABcCBfr5DT
 conAddress 是代币合约地址
 成功返回代币全称。
 失败或者无结果返回错误。
-例子：https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=callFun&consAddress=iSA5ABcCBfr5DTFYoxyNPnLSckoWz4KSk&data=name()
+
+例子：
+
+https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=callFun&consAddress=iSA5ABcCBfr5DTFYoxyNPnLSckoWz4KSk&data=name()
 
 ### 1.1.6查询地址所有币种余额
 {cmd=getproperty,address=xxxx}
