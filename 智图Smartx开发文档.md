@@ -202,7 +202,7 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=global-info
 
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=rules
 
-###1.2.3获取在线节点信息
+### 1.2.3获取在线节点信息
 {cmd=node,get=all}
 成功返回在线节点信息数组
 失败返回空数组
@@ -211,8 +211,7 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=rules
 
 https://wallet.smartx.one/satrpc/?cmd=Node&get=all
 
-
-###1.2.4获取所在矿池节点信息
+### 1.2.4获取所在矿池节点信息
 {cmd=state,style=2}
 成功返回矿池节点信息
 失败返回空数组
@@ -221,8 +220,7 @@ https://wallet.smartx.one/satrpc/?cmd=Node&get=all
 
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=Stats&style=2
 
-###1.2.5获取矿工信息
-
+### 1.2.5获取矿工信息
 {cmd=miner,Address=xxxx,transferIndex=0,transferColumn=10,minerIndex=0,minerColumn=10}
 成功返回矿工信息
 失败返回错误的矿工信息
