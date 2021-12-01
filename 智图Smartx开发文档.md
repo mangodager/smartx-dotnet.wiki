@@ -1,6 +1,6 @@
 Smartx-dotnet Development Document
 
-## 交易所接口
+## 1.1交易所接口
 ### 1.1.1 获取地址SAT交易数据列表
 {cmd=transaction,address=xxxx,index=x}
 成功返回带交易数据的数组。
@@ -183,4 +183,50 @@ Var privateKey = Wallet.GetMnemonicWord(KeyPair);获取私钥
 私钥获取公私钥对
 
 Var Keypair =Wallet.ImportKeyPair(privateKey)
+
+## 1.2其他接口
+###1.2.1获取全网信息：
+{cmd=global-info}
+成功返回当前高度、全网难度、全网算力
+例子：
+
+https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=global-info
+
+###1.2.2获取矿池节点信息
+{cmd=rules}
+成功返回矿池节点信息
+失败返回空
+
+例子：
+
+https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=rules
+
+###1.2.3获取在线节点信息
+{cmd=node,get=all}
+成功返回在线节点信息数组
+失败返回空数组
+
+例子：
+
+https://wallet.smartx.one/satrpc/?cmd=Node&get=all
+
+
+###1.2.4获取所在矿池节点信息
+{cmd=state,style=2}
+成功返回矿池节点信息
+失败返回空数组
+
+例子：
+
+https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=Stats&style=2
+
+###1.2.5获取矿工信息
+
+{cmd=miner,Address=xxxx,transferIndex=0,transferColumn=10,minerIndex=0,minerColumn=10}
+成功返回矿工信息
+失败返回错误的矿工信息
+
+例子：
+
+https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=miner&Address=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd&transferIndex=0&transferColumn=10&minerIndex=0&minerColumn=10
 
