@@ -202,7 +202,7 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=global-info
 
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=rules
 
-### 1.2.3获取在线节点信息
+### 1.2.3获取在线备用矿池信息
 {cmd=node,get=all}
 成功返回在线节点信息数组
 失败返回空数组
@@ -211,7 +211,7 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=rules
 
 https://wallet.smartx.one/satrpc/?cmd=Node&get=all
 
-### 1.2.4获取所在矿池节点信息
+### 1.2.4获取在线矿池节点信息
 {cmd=state,style=2}
 成功返回矿池节点信息
 失败返回空数组
