@@ -310,6 +310,27 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=Transfer&type=contract&hash=85e112
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=Transfer&type=contract&hash=7fd2c8ace2f193c912f76dadf0b6937dd3d63f8a69db34ca336dc3ed0db3a9ad&nonce=114&addressIn=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd&addressOut=VMHhAAYjvG4WiwTBkZpwD9qXJEMHavVAn&amount=&data=removeLiquidity("1")&depend=&timestamp=1620706105751&sign=dc52ac4288f2cb949d2344e63a7d3b231d519ce94719b3266e185bd0e1f6f51146eb29923854db48012473857fb6189c64974325b4235f1ec74dd12d3ab7a609725f0e5441d677c2d012c8d934da3d79350cec02448347e14cf300e1f15df9c7&remarks=
 
 
+## 1.4智图DAPP网页API
+下载SmartXSDK
+
+### 1.4.1授权接口
+1.3.1.1获取授权与用户地址
+
+SmartXSDK.getAuth(saveInfo);
+
+这个函数自己定义一个写在页面里面
+SaveInfo(info){
+          this.info = info;
+          if(info.checkInfo==="getAuth"){
+            this.address=info.address;保存数据使用
+          }
+          if(info.checkInfo==="sendTran"){
+            this.hash=info.hash;//保存数据使用
+            this.tranHash.push(info.hash);
+          }
+}
+
+
 
 
 
