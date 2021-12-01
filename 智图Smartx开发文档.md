@@ -154,14 +154,24 @@ https://wallet.smartx.one/satrpc/?v1.0.0&cmd=transfer&type=contract&hash=d41b4cb
 ### 1.1.13创建钱包
 1.得到js文件
 拿到源代码 ../wwwroot/js
+
 2.创建公私钥对及地址、私钥
+
 wallet.js 中函数
+
 创建公私钥对
+
 Var Keypair = Wallet.CreateKeyPair(randomText);函数创建并返回公私钥对
+
 获取地址
+
 Var address = Wallet.ToAddress(Keypair.publicKey);函数获取地址
+
 获取私钥
+
 Var privateKey = Wallet.GetMnemonicWord(KeyPair);获取私钥
+
 私钥获取公私钥对
+
 Var Keypair =Wallet.ImportKeyPair(privateKey)
 
