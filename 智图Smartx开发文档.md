@@ -265,4 +265,30 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=callfun&consAddress=gdnw9zpxekX2bR
 
 提示：钱包地址可填空，返回结果相当于在合约无数据。这样可查询合约数据
 
+### 1.3.4获取地址在某个质押合约的信息
+{cmd=callFun,consAddress=合约地址, 
+data=liquidityOf ("钱包地址","Z7JGya4MY9XX16TUWvQd4Xa6ysFoZuPjK")}
+
+例子：
+
+https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=callfun&consAddress=gdnw9zpxekX2bRRH1i1Ws689efi83nS1S&data=liquidityOf("fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd","Z7JGya4MY9XX16TUWvQd4Xa6ysFoZuPjK")
+
+提示：钱包地址可填空，返回结果相当于在合约无数据。这样可查询合约数据
+
+
+### 1.3.5获取地址在某个质押合约的解除信息，用来进行取回判断
+{cmd=callFun,consAddress=合约地址,data=allowance("钱包地址")}
+
+https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=callfun&consAddress=gdnw9zpxekX2bRRH1i1Ws689efi83nS1S&data=allowance("fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd")
+
+
+### 1.3.6添加质押合约
+添加质押合约是发送一笔代币转账。
+{cmd=transfer,type=contract,hash=xxxxx,nonce=xx,addressIn=发送地址,addressOut=代币合约地址,amount=,data=addLiquidity("添加金额","添加金额"),depend=,timestamp=世界时间,sign=xxxx}
+
+例子：
+
+https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=transfer&type=contract&hash=84eb890273e6edda8e18be95129238622f1cd10a8a6e4c78b0e3dfda28d751cc&nonce=111&addressIn=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd&addressOut=VMHhAAYjvG4WiwTBkZpwD9qXJEMHavVAn&amount=&data=addLiquidity("100000","100000")&depend=&timestamp=1620703664343&sign=7b5bd02c23117152babc67ec2b0a408a0f74b12b97b21e1315f7156116138b83c44411eddc538c621915f311ddda21d4555d4fc2b98f4a594ffa1889ba333d0a725f0e5441d677c2d012c8d934da3d79350cec02448347e14cf300e1f15df9c7&remarks=
+
+
 
