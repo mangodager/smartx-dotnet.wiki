@@ -232,3 +232,14 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=Stats&style=2
 
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=miner&Address=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd&transferIndex=0&transferColumn=10&minerIndex=0&minerColumn=10
 
+## 1.3矿池质押接口
+### 1.3.1获取全部质押合约信息
+{cmd=rules}
+成功返回全部矿池节点质押信息
+
+例子：
+
+https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=rules
+
+年化：25228800/资金池 *100%
+
