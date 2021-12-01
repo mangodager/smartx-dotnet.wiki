@@ -299,3 +299,18 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=transfer&type=contract&hash=84eb89
 
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=Transfer&type=contract&hash=85e11278544ffb03848cd09c6d118385359a122261aaa31d2592900215d5381e&nonce=112&addressIn=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd&addressOut=VMHhAAYjvG4WiwTBkZpwD9qXJEMHavVAn&amount=&data=diversionLiquidity("1","oMA8jZMP59uo6YrwNsJCiiCsYdGhDBNCC")&depend=&timestamp=1620704539357&sign=140f6b6bf4f91a5093e4788e8f0b8bdc71b5368bbdb38b3dbccfd944a094621b5ce2ec0af4d0faafd5445d171e1e5e52021fbfa6dbc89f286477fcd17a2afa0d725f0e5441d677c2d012c8d934da3d79350cec02448347e14cf300e1f15df9c7&remarks=
 
+
+### 1.3.8取回质押合约
+
+解除质押合约是发送一笔代币转账。
+{cmd=transfer,type=contract,hash=xxxxx,nonce=xx,addressIn=发送地址,addressOut=合约地址,amount=,data=removeLiquidity("要取回份额"),depend=,timestamp=世界时间,sign=xxxx}
+
+例子：
+
+https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=Transfer&type=contract&hash=7fd2c8ace2f193c912f76dadf0b6937dd3d63f8a69db34ca336dc3ed0db3a9ad&nonce=114&addressIn=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd&addressOut=VMHhAAYjvG4WiwTBkZpwD9qXJEMHavVAn&amount=&data=removeLiquidity("1")&depend=&timestamp=1620706105751&sign=dc52ac4288f2cb949d2344e63a7d3b231d519ce94719b3266e185bd0e1f6f51146eb29923854db48012473857fb6189c64974325b4235f1ec74dd12d3ab7a609725f0e5441d677c2d012c8d934da3d79350cec02448347e14cf300e1f15df9c7&remarks=
+
+
+
+
+
+
