@@ -243,3 +243,26 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=rules
 
 年化：25228800/资金池 *100%
 
+### 1.3.2获取地址质押合约信息
+{cmd=GetLiquidity,Address=xxxx,Factory=Z7JGya4MY9XX16TUWvQd4Xa6ysFoZuPjK,Pair=PledgePair}
+成功返回地址质押信息
+失败或者没有质押返回空键值对
+例子：
+https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=GetLiquidity&Address=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd&Factory=Z7JGya4MY9XX16TUWvQd4Xa6ysFoZuPjK&Pair=PledgePair
+
+
+年化：同全部质押信息获取
+占比：address的凭证/总凭证
+我的资金：占比*资金池
+
+### 1.3.3获取地址在某个质押合约的信息
+{cmd=callFun,consAddress=合约地址, 
+data=liquidityOf ("钱包地址","Z7JGya4MY9XX16TUWvQd4Xa6ysFoZuPjK")}
+
+例子：
+
+https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=callfun&consAddress=gdnw9zpxekX2bRRH1i1Ws689efi83nS1S&data=liquidityOf("fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd","Z7JGya4MY9XX16TUWvQd4Xa6ysFoZuPjK")
+
+提示：钱包地址可填空，返回结果相当于在合约无数据。这样可查询合约数据
+
+
