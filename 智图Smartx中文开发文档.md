@@ -4,7 +4,7 @@ Smartx-dotnet Development Document
 
 可以在任意的smartx节点中运行接口
 
-### 1.1.1 获取地址SAT交易数据列表
+### 1.1.1获取地址SAT交易数据列表
 {cmd=transaction,address=xxxx,index=x}
 成功返回带交易数据的数组。
 失败或者无交易返回空数组。
