@@ -247,9 +247,10 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=rules
 {cmd=GetLiquidity,Address=xxxx,Factory=Z7JGya4MY9XX16TUWvQd4Xa6ysFoZuPjK,Pair=PledgePair}
 成功返回地址质押信息
 失败或者没有质押返回空键值对
-例子：
-https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=GetLiquidity&Address=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd&Factory=Z7JGya4MY9XX16TUWvQd4Xa6ysFoZuPjK&Pair=PledgePair
 
+例子：
+
+https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=GetLiquidity&Address=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd&Factory=Z7JGya4MY9XX16TUWvQd4Xa6ysFoZuPjK&Pair=PledgePair
 
 年化：同全部质押信息获取
 占比：address的凭证/总凭证
