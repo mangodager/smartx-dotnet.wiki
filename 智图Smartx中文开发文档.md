@@ -327,10 +327,8 @@ SaveInfo(info){
             this.hash=info.hash;保存数据使用
 
             this.tranHash.push(info.hash);
-
           }
 }
-
 
 ### 1.4.2支付接口
 
