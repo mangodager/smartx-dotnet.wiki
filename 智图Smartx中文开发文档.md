@@ -13,16 +13,7 @@ Smartx-dotnet Development Document
 
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=transactions&address=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd&index=0
 
-### 1.1.2查询地址的所有代币交易
-{cmd=contract,address=xxx,index=x}
-成功返回带有代币交易数据的数组。
-失败或者无交易返回空数组。
-
-例子：
-
-https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=contract&address=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd&index=0
-
-### 1.1.3查询代币的简称
+### 1.1.2查询代币的简称
 {cmd=callFun,consAddress=xxx,data=symbol()}
 conAddress 是代币合约地址
 成功返回代币简称。
@@ -32,7 +23,7 @@ conAddress 是代币合约地址
 
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=callFun&consAddress=iSA5ABcCBfr5DTFYoxyNPnLSckoWz4KSk&data=symbol()
 
-### 1.1.4查询代币的总量
+### 1.1.3查询代币的总量
 {cmd=callFun,consAddress=xxx,data=totalSupply()}
 conAddress 是代币合约地址
 成功返回代币总量。
@@ -42,7 +33,7 @@ conAddress 是代币合约地址
 
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=callFun&consAddress=iSA5ABcCBfr5DTFYoxyNPnLSckoWz4KSk&data=totalSupply()
 
-### 1.1.5查询代币的全称
+### 1.1.4查询代币的全称
 {cmd=callFun,consAddress=xxx,data=name()}
 conAddress 是代币合约地址
 成功返回代币全称。
@@ -52,7 +43,7 @@ conAddress 是代币合约地址
 
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=callFun&consAddress=iSA5ABcCBfr5DTFYoxyNPnLSckoWz4KSk&data=name()
 
-### 1.1.6查询地址所有币种余额
+### 1.1.5查询地址所有币种余额
 {cmd=getproperty,address=xxxx}
 {"1":"SAT:281131.81851183:","2":"WF:666:Qz9h3zz7dpwPgvMukpy8cTXPq7yNFoKmq","3":"sETH:42270.0035:RtB92Jk6G6BSrqw42X9vvnJUKRS5y8bFz"}
 1.为SAT主币余额。后面的为代币余额
@@ -61,7 +52,7 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=callFun&consAddress=iSA5ABcCBfr5DT
 
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=GetProperty&address=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd
 
-### 1.1.7查询地址的某种代币的所有交易
+### 1.1.6查询地址的某种代币的所有交易
 {cmd=gettransfers,address=xxx,index=第n笔交易,token=代币地址}
 成功返回带有代币交易数据的数组。
 失败或者无交易返回空数组。
@@ -70,7 +61,7 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=GetProperty&address=fXDMHPEaxv6udV
 
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=gettransfers&address=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd&index=0&token=iSA5ABcCBfr5DTFYoxyNPnLSckoWz4KSk
 
-### 1.1.8查询交易信息
+### 1.1.7查询交易信息
 {cmd=TransferState,hash=xxxxxxxxx}
 查询到交易返回信息
 如果返回信息里面height>0，代表信息交易成功。
@@ -83,7 +74,7 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=gettransfers&address=fXDMHPEaxv6ud
 
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=TransferState&hash=edc81933a79706a0e4971f83672f7cd063eb03de9b18beac6de940e61dd37009
 
-### 1.1.9根据高度获取出块信息
+### 1.1.8根据高度获取出块信息
 {cmd=getnearblock,browserIndex=xxxx}(browserIndex代表高度)
 成功返回包括该高度在内的20高度块信息 。0会从当前高度开始返回20个高度块
 失败返回空数组
@@ -92,7 +83,7 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=TransferState&hash=edc81933a79706a
 
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=getnearblock&browserIndex=59956
 
-### 1.1.10根据hash获取区块信息
+### 1.1.9根据hash获取区块信息
 {cmd=block-by-hash,hash=xxxxxxxx}
 成功返回块信息
 失败返回false
@@ -102,8 +93,8 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=getnearblock&browserIndex=59956
 
 https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=block-by-hash&hash=00000000d1c11eea5fbf587d51293350b238b76cb671afcd860b9182fb814c3c
 
-### 1.1.11发送普通SAT交易
-#### 1.1.11.1获取nonce值
+### 1.1.10发送普通SAT交易
+#### 1.1.10.1获取nonce值
 { cmd=genonce,address=xxxx}
 成功返回nonce值
 失败或者无交易历史返回nonce值0
@@ -112,7 +103,7 @@ https://wallet.smartx.one/satrpc/?v=1.0.0&cmd=block-by-hash&hash=00000000d1c11ee
 
 https://wallet.smartx.one/satrpc/?v1.0.0&cmd=getnonce&address=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd
 
-#### 1.1.11.2填写信息,发送交易
+#### 1.1.10.2填写信息,发送交易
 {cmd=transfer,type=transfer,hash=xxxxx,nonce=xx,addressIn=发送地址,addressOut=接收地址,amount=交易金额,data=,depend=,timestamp=世界时间,sign=xxxx}
 发送交易成功返回success值true代表入链了
 发送交易失败返回success值false 代表交易未入链，rel值代表失败原因。
@@ -143,7 +134,7 @@ rel:失败原因 ：
 -10、转出地址无效
 -11、交易包大小超过限制
 
-### 1.1.12发送代币交易
+### 1.1.11发送代币交易
 1.获取nonce值
 
 2.填写信息，发送交易
@@ -163,7 +154,7 @@ rel:失败原因 ：
 
 https://wallet.smartx.one/satrpc/?v1.0.0&cmd=transfer&type=contract&hash=d41b4cb4e78d923f9255652f653db865fd0e030d3b9cceb9f434f0f2ae768e34&nonce=47&addressIn=fXDMHPEaxv6udVLBuBmjLKPscbNskTBXd&addressOut=Qz9h3zz7dpwPgvMukpy8cTXPq7yNFoKmq&amount=&data=transfer("dzY6xwsjF8WKS9xQn7x5D8SLL53PDbeX4","2")&depend=&timestamp=1618300612894&sign=1501cc1b4d7524721dbed943b7d4467795fa2f996fc3a9975ae6c267afc98b76f6bb8f3c63e5279a2c4a36295a7fecbd1dcb6ced42e73feea59eba7a14fc0703725f0e5441d677c2d012c8d934da3d79350cec02448347e14cf300e1f15df9c7&remarks=
 
-### 1.1.13创建钱包
+### 1.1.12创建钱包
 1.得到源代码wallet.js
 https://github.com/mangodager/smartx-dotnet/blob/master/wwwroot/js/wallet.js
 
