@@ -329,7 +329,6 @@ SaveInfo(info){
             this.tranHash.push(info.hash);
 
           }
-
 }
 
 
